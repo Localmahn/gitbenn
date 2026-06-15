@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sawmill Pro | Industrial Timber Solutions</title>
+
+<link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+<div class="logo">Sawmill Pro</div>
+
+<nav id="nav">
+<a href="#home" >Home</a>
+<a href="#about">About</a>
+<a href="#products">Products</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+</header>
+
+<!-- HOME -->
+<section id="home" class="hero">
+<h1>Premium Timber & Sawmill Solutions</h1>
+<p>High-quality wood processing for construction and industry</p>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+<div><h2 class="counter" data-target="5000">0</h2><p>Projects</p></div>
+<div><h2 class="counter" data-target="120">0</h2><p>Workers</p></div>
+<div><h2 class="counter" data-target="25">0</h2><p>Years Experience</p></div>
+<div><h2 class="counter" data-target="15000">0</h2><p>Tons Processed</p></div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="page">
+<h1>About Us</h1>
+
+<p>
+Sawmill Pro is a leading timber processing company specializing in hardwood,
+softwood, and industrial wood products.
+</p>
+
+<h2>Mission</h2>
+<p>Deliver sustainable, high-quality timber products globally.</p>
+
+<h2>Vision</h2>
+<p>To be Africa’s leading modern sawmill and wood supplier.</p>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="page">
+
+<h1>Our Products</h1>
+
+<div class="filters">
+<button onclick="filterProducts('all')">All</button>
+<button onclick="filterProducts('wood')">Wood</button>
+<button onclick="filterProducts('timber')">Timber</button>
+<button onclick="filterProducts('industrial')">Industrial</button>
+</div>
+
+<div class="grid">
+
+<div class="card wood">Pine Wood</div>
+<div class="card wood">Oak Wood</div>
+<div class="card timber">Construction Timber</div>
+<div class="card timber">Roof Timber</div>
+<div class="card industrial">Pallet Boards</div>
+<div class="card industrial">Packaging Wood</div>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="page">
+
+<h1>Our Services</h1>
+
+<div class="services">
+<div>Custom Wood Cutting</div>
+<div>Timber Drying (Kiln)</div>
+<div>Wood Treatment</div>
+<div>Bulk Supply Contracts</div>
+<div>Export Services</div>
+<div>Construction Support</div>
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="page">
+
+<h1>Contact Us</h1>
+
+<form id="contactForm">
+
+<input type="text" placeholder="Full Name" required>
+<input type="email" placeholder="Email Address" required>
+<input type="tel" placeholder="Phone Number">
+<textarea placeholder="Your Message" required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 Sawmill Pro. All Rights Reserved.</p>
+</footer>
+
+<script src="java.js"></script>
+</body>
+</html>
